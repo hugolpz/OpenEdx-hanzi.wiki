@@ -5,7 +5,7 @@ Bienvenus sur le site de développement de OpenEdX-Hanzi ! Après connexion, vou
 - [Suggérer une fonctionnalité utile](../issues) > cliquez sur "new issue"
 
 ### Pour les developpeurs
-L'application est en JS assez bourrin.
+L'application est en JS client side assez simple et bourrin.
 - [Lire le README.md](../)
 - [Explorer les projets parents](../#dependencies)
 - [Discuter des modules, données utilisées, données disponibles en ligne](../issues)
