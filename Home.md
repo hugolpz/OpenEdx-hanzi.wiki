@@ -3,6 +3,7 @@ Bienvenus sur le site de développement de OpenEdX-Hanzi ! Après connexion, vou
 ### Pour les utilisateurs vigilants
 - [Signaler un bug, un aspect à corriger](../issues) > cliquez sur "new issue"
 - [Suggérer une fonctionnalité utile](../issues) > cliquez sur "new issue"
+- [Accéder aux données lexicales du MOOC "Kit de Langue Chinoise"](https://docs.google.com/spreadsheets/d/1jWtLcidgkvfMFLtVNxY_ASmO-m6MobxPWrc9AtZvZNM/edit?usp=sharing) (demander les droits d'écriture si nécessaire)
 
 ### Pour les developpeurs
 L'application est en JS client side assez simple et bourrin.
