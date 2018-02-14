@@ -7,6 +7,8 @@ Bienvenus sur le site de développement de OpenEdX-Hanzi ! Après connexion, vou
 ### Pour les developpeurs
 L'application est en JS assez bourrin.
 - [Lire le README.md](../)
-- [Poser des questions sur les modules, données utilisé, données du domaine](../issues)
+- [Explorer les projets parents](../#dependencies)
+- [Discuter des modules, données utilisées, données disponibles en ligne](../issues)
 - [Proposer votre aide pour rajouter des fonctionalités](../issues)
 
+Ce projet s'inscrit dans la mouvance open source liée à l'apprentissage du chinois. Il existe aujourd'hui de nombreuses ressources libres à utiliser et diffuser.
