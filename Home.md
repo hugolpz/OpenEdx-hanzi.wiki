@@ -1,8 +1,8 @@
 Bienvenus sur le site de développement de OpenEdX-Hanzi ! Après connexion, vous pourrez :
 
 ### Pour les utilisateurs vigilants
-- [Signaler un bug, un aspect à corriger](../issues)
-- [Suggérer une fonctionnalité utile](../issues)
+- [Signaler un bug, un aspect à corriger](../issues) > cliquez sur "new issue"
+- [Suggérer une fonctionnalité utile](../issues) > cliquez sur "new issue"
 
 ### Pour les developpeurs
 L'application est en JS assez bourrin.
