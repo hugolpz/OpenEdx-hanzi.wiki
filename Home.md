@@ -2,7 +2,7 @@ Bienvenus sur le site de développement de OpenEdX-Hanzi ! Après connexion, vou
 
 ### Pour les utilisateurs vigilants
 - [Signaler un bug, un aspect à corriger](../issues)
-- [Suggérer une nouvelle fonctionnalité utile](../issues)
+- [Suggérer une fonctionnalité utile](../issues)
 
 ### Pour les developpeurs
 L'application est en JS assez bourrin.
